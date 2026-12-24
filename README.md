@@ -68,21 +68,12 @@ Competing with **USF CyberHerd**, a nationally ranked CTF team.
 
 ## Experience
 
-**Security Analyst Apprentice** — Cyber Florida · *Aug 2026 – Present*
-Investigate botnet activity and network telemetry to surface IOCs, C2 channels, and lateral
-movement; perform code-level analysis of malware samples and exploit payloads.
-
-**SOC Team Lead Intern** — Geographic Solutions · *Oct 2025 – Aug 2026*
-Led threat-hunting campaigns against injection flaws and authentication bypasses in web apps;
-tuned detection rules with vendor engineers across the SDLC and incident-response workflow.
-
-**President & Red Team Captain** — Whitehatters Computer Security Club · *Aug 2024 – Present*
-Scaled the club to **500+ members** with sponsorships from HackTheBox, Cyber Florida, Rapid7,
-and ReliaQuest; designed and deployed CTF challenges on Proxmox for **100+ participants**.
-
-**Information Systems Intern** — Sarasota Memorial Health Care System · *Jun 2024 – Aug 2024*
-Secured and deployed **1,100+ VDI / IGEL thin clients** in a HIPAA-regulated environment using
-Ivanti and Active Directory.
+| Role | Organization | When |
+|:---|:---|:---|
+| Security Analyst Apprentice | Cyber Florida | Aug 2026 – Present |
+| SOC Team Lead Intern | Geographic Solutions | Oct 2025 – Aug 2026 |
+| President & Red Team Captain | Whitehatters Computer Security Club | Aug 2024 – Present |
+| Information Systems Intern | Sarasota Memorial Health Care System | Jun 2024 – Aug 2024 |
 
 ## Certifications
 
