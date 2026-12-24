@@ -26,8 +26,6 @@ of the wire — breaking into applications and hardening the SOC that catches th
 Red Team Captain and penetration tester. Web exploitation across the OWASP Top 10, reverse
 engineering, and vulnerability analysis in real-world consulting scenarios — **1st at DEF CON 34
 ICS Village**, **1st at US CyberCon** Attack/Defense, **2nd at the Northeast CPTC**.
-<br><br>
-`Burp Suite` · `SQLmap` · `Nmap` · `Ghidra` · `Metasploit` · `Hydra` · `NetExec`
 
 </td><td width="50%" valign="top">
 
@@ -36,8 +34,6 @@ ICS Village**, **1st at US CyberCon** Attack/Defense, **2nd at the Northeast CPT
 Blue-team monitoring and threat hunting in a production SOC. I track botnet activity, C2
 communication, and lateral movement, then tune detection rules with vendor engineers across the
 SDLC and incident-response workflow.
-<br><br>
-`CrowdStrike Falcon` · `Splunk` · `Elastic` · `Microsoft Defender`
 
 </td></tr>
 <tr><td width="50%" valign="top">
@@ -47,8 +43,6 @@ SDLC and incident-response workflow.
 Code-level analysis of malware samples and exploit payloads. I triage indicators of compromise
 across VirusTotal, Any.Run, AbuseIPDB, and Shodan, document attack vectors, and recommend
 application-layer mitigations.
-<br><br>
-`VirusTotal` · `Any.Run` · `Shodan` · `AbuseIPDB`
 
 </td><td width="50%" valign="top">
 
@@ -56,8 +50,6 @@ application-layer mitigations.
 
 HackTheBox Certified Offensive AI Expert. I build agentic AI security harnesses on Hermes and
 OpenRouter LLM APIs that accelerate CTF solving, forensic triage, and exploit development.
-<br><br>
-`Python` · `C / C++` · `LLM APIs` · `Prompt Engineering` · `CI/CD` · `Proxmox`
 
 </td></tr>
 </table>
