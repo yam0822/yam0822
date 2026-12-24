@@ -8,7 +8,7 @@ Computer Engineering student at the University of South Florida and a Security A
 Apprentice at Cyber Florida. I work both sides of the wire: breaking into applications as a
 penetration tester and CTF competitor, and defending the SOC that catches the next attacker.
 
-`DEF CON 34, 1st place` &nbsp;·&nbsp; `5 top-4 competition finishes` &nbsp;·&nbsp; `500+ members led` &nbsp;·&nbsp; `1,100+ endpoints secured`
+`DEF CON 34, 1st place` &nbsp;·&nbsp; `5 top-4 competition finishes` &nbsp;·&nbsp; `500+ members led @ WCSC`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nathanyamusf-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathanyamusf)
 
