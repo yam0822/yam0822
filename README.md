@@ -4,7 +4,7 @@
 
 ### I break applications, defend SOCs, and win CTFs.
 
-Computer Engineering student at the University of South Florida (GPA 3.65) and a Security Analyst
+Computer Engineering student at the University of South Florida and a Security Analyst
 Apprentice at Cyber Florida, where I reverse-engineer live malware and hunt botnet C2 traffic. I
 took 1st place at DEF CON 34, lead a 500+ member security club as president, and build agentic AI
 harnesses that speed up exploit development and forensic triage. I work both sides of the wire:
@@ -23,8 +23,8 @@ breaking into applications and defending the SOC that catches the next attacker.
 
 **Offensive security and red teaming**
 
-Red Team Captain and penetration tester. I do web exploitation across the OWASP Top 10, reverse
-engineering, and vulnerability analysis in real consulting scenarios. First at DEF CON 34 ICS
+Penetration tester. I do web exploitation across the OWASP Top 10, reverse engineering, and
+vulnerability analysis in real consulting scenarios. First at DEF CON 34 ICS
 Village, first at US CyberCon Attack/Defense, second at the Northeast CPTC.
 
 </td><td width="50%" valign="top">
@@ -71,7 +71,7 @@ Competing with USF CyberHerd, a nationally ranked CTF team.
 |:---|:---|:---|
 | Security Analyst Apprentice | Cyber Florida | Aug 2026 - Present |
 | SOC Team Lead Intern | Geographic Solutions | Oct 2025 - Aug 2026 |
-| President and Red Team Captain | Whitehatters Computer Security Club | Aug 2024 - Present |
+| President | Whitehatters Computer Security Club | Aug 2024 - Present |
 | Information Systems Intern | Sarasota Memorial Health Care System | Jun 2024 - Aug 2024 |
 
 ## Certifications
@@ -81,7 +81,7 @@ HackTheBox Certified Offensive AI Expert (COAE) &nbsp;·&nbsp; CompTIA Security+
 <div align="center">
 <br>
 
-B.S. Computer Engineering, University of South Florida · GPA 3.65 · Graduating May 2028
+B.S. Computer Engineering, University of South Florida · Graduating May 2028
 
 Open to offensive and blue-team security internships. &nbsp;·&nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/nathanyamusf)
 
