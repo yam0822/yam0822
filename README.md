@@ -60,7 +60,7 @@ forensic triage, and exploit development.
 | 🥉 3rd | Adam Savage Red Team Challenge, Cy4DataLabs |
 | 4th | C.I.R.C.U.S. DFIR, National Finals |
 
-Competing with USF CyberHerd, a nationally ranked CTF team.
+Member of USF CyberHerd, a nationally ranked CTF team.
 
 ## Experience
 
