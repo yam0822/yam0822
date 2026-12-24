@@ -5,10 +5,8 @@
 ### I break applications, defend SOCs, and win CTFs.
 
 Computer Engineering student at the University of South Florida and a Security Analyst
-Apprentice at Cyber Florida, where I reverse-engineer live malware and hunt botnet C2 traffic. I
-took 1st place at DEF CON 34, lead a 500+ member security club as president, and build agentic AI
-harnesses that speed up exploit development and forensic triage. I work both sides of the wire:
-breaking into applications and defending the SOC that catches the next attacker.
+Apprentice at Cyber Florida. I work both sides of the wire: breaking into applications as a
+penetration tester and CTF competitor, and defending the SOC that catches the next attacker.
 
 `DEF CON 34, 1st place` &nbsp;·&nbsp; `5 top-4 competition finishes` &nbsp;·&nbsp; `500+ members led` &nbsp;·&nbsp; `1,100+ endpoints secured`
 
@@ -23,9 +21,8 @@ breaking into applications and defending the SOC that catches the next attacker.
 
 **Offensive security and red teaming**
 
-Penetration tester. I do web exploitation across the OWASP Top 10, reverse engineering, and
-vulnerability analysis in real consulting scenarios. First at DEF CON 34 ICS
-Village, first at US CyberCon Attack/Defense, second at the Northeast CPTC.
+Web exploitation across the OWASP Top 10, reverse engineering, and vulnerability analysis in real
+consulting scenarios.
 
 </td><td width="50%" valign="top">
 
@@ -47,8 +44,8 @@ across VirusTotal, Any.Run, AbuseIPDB, and Shodan, then recommend application-la
 
 **AI security engineering**
 
-HackTheBox Certified Offensive AI Expert. I build agentic AI security harnesses on Hermes and
-OpenRouter LLM APIs that speed up CTF solving, forensic triage, and exploit development.
+I build agentic AI security harnesses on Hermes and OpenRouter LLM APIs that speed up CTF solving,
+forensic triage, and exploit development.
 
 </td></tr>
 </table>
