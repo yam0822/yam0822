@@ -50,6 +50,14 @@ forensic triage, and exploit development.
 </td></tr>
 </table>
 
+## Projects
+
+| Project | What it is |
+|:---|:---|
+| [yam](https://github.com/yam0822/yam) | A CTF and forensics solver that identifies a file, searches it for flags, and breaks encodings, stego, archives, classical crypto, weak RSA, captures, and binaries. |
+| [adversarial-examples](https://github.com/yam0822/adversarial-examples) | Pure-PyTorch FGSM and iterative FGSM attacks that drop a 98.5% MNIST classifier to 7.8% accuracy. |
+| [mcp-security-tools](https://github.com/yam0822/mcp-security-tools) | Offensive tooling for testing Model Context Protocol servers: info disclosure, command injection, and SQL injection. |
+
 ## Competitive results
 
 | Placement | Competition |
