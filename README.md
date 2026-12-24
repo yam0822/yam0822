@@ -66,6 +66,7 @@ Member of USF CyberHerd, a nationally ranked CTF team.
 
 | Project | What it is |
 |:---|:---|
+| [ai-cve-lab-public](https://github.com/yam0822/ai-cve-lab-public) | A semi-autonomous research pipeline that discovers, source-audits, and coordinates disclosure of vulnerabilities in open-source AI/LLM infrastructure. |
 | [yam](https://github.com/yam0822/yam) | A CTF and forensics solver that identifies a file, searches it for flags, and breaks encodings, stego, archives, classical crypto, weak RSA, captures, and binaries. |
 | [adversarial-examples](https://github.com/yam0822/adversarial-examples) | Pure-PyTorch FGSM and iterative FGSM attacks that drop a 98.5% MNIST classifier to 7.8% accuracy. |
 | [elasticnet-attack](https://github.com/yam0822/elasticnet-attack) | A sparse adversarial attack (ElasticNet / EAD) with a from-scratch FISTA optimizer; 100% success on MNIST. |
