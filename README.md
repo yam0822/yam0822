@@ -18,37 +18,50 @@ penetration tester and CTF competitor, and defending the SOC that catches the ne
 
 <table>
 <tr>
-<td width="47%" valign="top">
+<td width="50%" valign="top">
+
+<br>
 
 **Offensive security and red teaming**
 
 Web exploitation across the OWASP Top 10, reverse engineering, and vulnerability analysis in real consulting scenarios.
 
+<br>
+
 </td>
-<td width="6%"></td>
-<td width="47%" valign="top">
+<td width="50%" valign="top">
+
+<br>
 
 **Security operations and defense**
 
 Blue-team monitoring and threat hunting in a production SOC. I track botnet activity, C2 communication, and lateral movement, then tune detection rules with vendor engineers across the SDLC and incident-response workflow.
 
+<br>
+
 </td>
 </tr>
-<tr><td colspan="3"><br><br></td></tr>
 <tr>
-<td width="47%" valign="top">
+<td width="50%" valign="top">
+
+<br>
 
 **Threat intel and malware analysis**
 
 Code-level analysis of malware samples and exploit payloads. I triage indicators of compromise across VirusTotal, Any.Run, AbuseIPDB, and Shodan, then recommend application-layer mitigations.
 
+<br>
+
 </td>
-<td width="6%"></td>
-<td width="47%" valign="top">
+<td width="50%" valign="top">
+
+<br>
 
 **AI security engineering**
 
 I build agentic AI security harnesses on Hermes and OpenRouter LLM APIs that speed up CTF solving, forensic triage, and exploit development.
+
+<br>
 
 </td>
 </tr>
