@@ -73,7 +73,6 @@ Member of USF CyberHerd, a nationally ranked CTF team.
 | [adversarial-training](https://github.com/yam0822/adversarial-training) | Hardening a classifier by training on adversarial examples, holding 75.7% accuracy under attack where a baseline drops to 34.6%. |
 | [dp-sgd](https://github.com/yam0822/dp-sgd) | Differentially private training with Opacus that defends an image classifier against membership inference. |
 | [mcp-security-tools](https://github.com/yam0822/mcp-security-tools) | Offensive tooling for testing Model Context Protocol servers: info disclosure, command injection, and SQL injection. |
-| [kali-vm-setup](https://github.com/yam0822/kali-vm-setup) | A one-command provisioning script for a fresh Kali Linux VM: tool installs, keybindings, and a randomized LightDM login wallpaper. |
 
 ## Experience
 
