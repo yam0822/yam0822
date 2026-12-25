@@ -35,7 +35,7 @@ Penetration testing across web and custom applications, AI models, and command-a
 
 **AI Security Engineering**
 
-Blending traditional vulnerability research with augmented research harnesses — studying the latest AI advances and their weaknesses, and building tooling to secure them.
+Blending traditional vulnerability research with augmented research harnesses to study the latest AI advances and their weaknesses, then building tooling to secure them.
 
 <br>
 
@@ -48,7 +48,7 @@ Blending traditional vulnerability research with augmented research harnesses �
 
 **Security Operations & Defense**
 
-Blue-team SOC work, active mitigation engineering, and EDR-driven detection — staying current on emerging threat intelligence and the evolving AI attack landscape.
+Blue-team SOC work, active mitigation engineering, and EDR-driven detection, while staying current on emerging threat intelligence and the evolving AI attack landscape.
 
 <br>
 
@@ -72,7 +72,7 @@ Competing with USF CyberHerd to apply these technical and business skills in rea
 
 **Hardware Engineering**
 
-Designing and manufacturing custom PCBs for personal projects — guitar pedals, bespoke builds, and cybersecurity gadgets.
+Designing and manufacturing custom PCBs for personal projects: guitar pedals, bespoke builds, and cybersecurity gadgets.
 
 <br>
 
