@@ -14,7 +14,7 @@ penetration tester and CTF competitor, and defending the SOC that catches the ne
 
 </div>
 
-## What I do
+## What I love working on
 
 <table>
 <tr>
@@ -22,9 +22,9 @@ penetration tester and CTF competitor, and defending the SOC that catches the ne
 
 <br>
 
-**Offensive security and red teaming**
+**Offensive Security & Red Teaming**
 
-Web exploitation across the OWASP Top 10, reverse engineering, and vulnerability analysis in real consulting scenarios.
+Penetration testing across web and custom applications, AI models, and command-and-control (C2) infrastructure.
 
 <br>
 
@@ -33,9 +33,9 @@ Web exploitation across the OWASP Top 10, reverse engineering, and vulnerability
 
 <br>
 
-**Security operations and defense**
+**AI Security Engineering**
 
-Blue-team monitoring and threat hunting in a production SOC. I track botnet activity, C2 communication, and lateral movement, then tune detection rules with vendor engineers across the SDLC and incident-response workflow.
+Blending traditional vulnerability research with augmented research harnesses — studying the latest AI advances and their weaknesses, and building tooling to secure them.
 
 <br>
 
@@ -46,9 +46,9 @@ Blue-team monitoring and threat hunting in a production SOC. I track botnet acti
 
 <br>
 
-**Threat intel and malware analysis**
+**Security Operations & Defense**
 
-Code-level analysis of malware samples and exploit payloads. I triage indicators of compromise across VirusTotal, Any.Run, AbuseIPDB, and Shodan, then recommend application-layer mitigations.
+Blue-team SOC work, active mitigation engineering, and EDR-driven detection — staying current on emerging threat intelligence and the evolving AI attack landscape.
 
 <br>
 
@@ -57,9 +57,22 @@ Code-level analysis of malware samples and exploit payloads. I triage indicators
 
 <br>
 
-**AI security engineering**
+**Competitive Security**
 
-I build agentic AI security harnesses on Hermes and OpenRouter LLM APIs that speed up CTF solving, forensic triage, and exploit development.
+Competing with USF CyberHerd to apply these technical and business skills in realistic, real-world engagements at competitions worldwide.
+
+<br>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<br>
+
+**Hardware Engineering**
+
+Designing and manufacturing custom PCBs for personal projects — guitar pedals, bespoke builds, and cybersecurity gadgets.
 
 <br>
 
