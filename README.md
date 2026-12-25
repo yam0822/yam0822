@@ -24,7 +24,7 @@ penetration tester and CTF competitor, and defending the SOC that catches the ne
 
 **Offensive Security & Red Teaming**
 
-Penetration testing across web and custom applications, AI models, and command-and-control (C2) infrastructure.
+Full-scope penetration testing and red-team operations across web and custom applications, AI models, and command-and-control (C2) infrastructure.
 
 <br>
 
