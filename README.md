@@ -17,39 +17,39 @@ penetration tester and CTF competitor, and defending the SOC that catches the ne
 ## What I do
 
 <table>
-<tr><td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-**Offensive security and red teaming**
+### ⚔️ Offensive Security & Red Teaming
 
-Web exploitation across the OWASP Top 10, reverse engineering, and vulnerability analysis in real
-consulting scenarios.
+Web exploitation across the OWASP Top 10, reverse engineering, and vulnerability analysis in real consulting engagements.
 
-</td><td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-**Security operations and defense**
+### 🛡️ Security Operations & Defense
 
-Blue-team monitoring and threat hunting in a production SOC. I track botnet activity, C2
-communication, and lateral movement, then tune detection rules with vendor engineers across the
-SDLC and incident-response workflow.
+Threat hunting in a production SOC — tracking botnets, C2, and lateral movement, then tuning detections alongside vendor engineers.
 
-</td></tr>
-<tr><td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Threat intel and malware analysis**
+### 🔬 Threat Intel & Malware Analysis
 
-Code-level analysis of malware samples and exploit payloads. I triage indicators of compromise
-across VirusTotal, Any.Run, AbuseIPDB, and Shodan, then recommend application-layer mitigations.
+Code-level analysis of malware and exploit payloads. I triage IOCs across VirusTotal, Any.Run, AbuseIPDB, and Shodan.
 
-</td><td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-**AI security engineering**
+### 🤖 AI Security Engineering
 
-I build agentic AI security harnesses on Hermes and OpenRouter LLM APIs that speed up CTF solving,
-forensic triage, and exploit development.
+Agentic AI harnesses on Hermes and OpenRouter LLM APIs that accelerate CTF solving, forensic triage, and exploit development.
 
-</td></tr>
+</td>
+</tr>
 </table>
-
 ## Competitive results
 
 | Placement | Competition |
