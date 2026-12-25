@@ -50,6 +50,7 @@ Agentic AI harnesses on Hermes and OpenRouter LLM APIs that accelerate CTF solvi
 </td>
 </tr>
 </table>
+
 ## Competitive results
 
 | Placement | Competition |
